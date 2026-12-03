@@ -31,66 +31,38 @@
   <meta name="twitter:image" content="https://md-asgar-manufacturing.vercel.app/public/banner.png" />
 
   <!-- =========================
-       JSON-LD STRUCTURED DATA (GOOGLE SCHEMA)
+       JSON-LD STRUCTURED DATA (WHOLESALE BUSINESS ONLY)
   ========================== -->
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
-    "@graph": [
-      {
-        "@type": ["Organization", "LocalBusiness"],
-        "name": "ASGAR Manufacturer Bags",
-        "alternateName": "MD Asgar Manufacturing",
-        "url": "https://md-asgar-manufacturing.vercel.app/",
-        "image": "https://md-asgar-manufacturing.vercel.app/public/banner.png",
-        "description": "Family-run trolley and travel bag manufacturer in Ludhiana, Punjab offering wholesale, bulk, and custom OEM luggage manufacturing across India.",
-        "telephone": "+91-9653181917",
-        "email": "aspak0131@gmail.com",
-        "address": {
-          "@type": "PostalAddress",
-          "streetAddress": "Guru Hargobind Nagar, Gali No. 12",
-          "addressLocality": "Ludhiana",
-          "addressRegion": "Punjab",
-          "postalCode": "141001",
-          "addressCountry": "IN"
-        },
-        "areaServed": {
-          "@type": "Country",
-          "name": "India"
-        },
-        "hasMap": "https://maps.app.goo.gl/Nszn23Rwh92gyqQn9?g_st=aw",
-        "sameAs": [
-          "https://www.instagram.com/asgarluxurybags?stkn=MWRvcnloZGdvOWNlcg==",
-          "https://www.facebook.com/share/1H4wcmmLet/",
-          "https://x.com/md_asgar_786",
-          "https://www.threads.com/@asgarluxurybags",
-          "https://www.youtube.com/@asgarluxurybags"
-        ]
-      },
-      {
-        "@type": "Product",
-        "name": "Wholesale Trolley & Travel Bags (20\", 24\", 28\" & Custom Sizes)",
-        "image": [
-          "https://md-asgar-manufacturing.vercel.app/public/product-collection-01.png",
-          "https://md-asgar-manufacturing.vercel.app/public/product-collection-02.png",
-          "https://md-asgar-manufacturing.vercel.app/public/product-collection-03.png"
-        ],
-        "description": "Factory-direct wholesale trolley bags and travel luggage manufactured in Ludhiana, Punjab. Available in 20, 24, 28 inch sets and custom OEM branding with 6-month warranty and All-India bulk delivery.",
-        "brand": {
-          "@type": "Brand",
-          "name": "ASGAR Manufacturer Bags"
-        },
-        "offers": {
-          "@type": "Offer",
-          "url": "https://md-asgar-manufacturing.vercel.app/#contact",
-          "priceCurrency": "INR",
-          "availability": "https://schema.org/InStock",
-          "seller": {
-            "@type": "Organization",
-            "name": "ASGAR Manufacturer Bags"
-          }
-        }
-      }
+    "@type": ["Organization", "LocalBusiness"],
+    "name": "ASGAR Manufacturer Bags",
+    "alternateName": "MD Asgar Manufacturing",
+    "url": "https://md-asgar-manufacturing.vercel.app/",
+    "image": "https://md-asgar-manufacturing.vercel.app/public/banner.png",
+    "description": "Family-run trolley and travel bag manufacturer in Ludhiana, Punjab offering wholesale, bulk, and custom OEM luggage manufacturing across India.",
+    "telephone": "+91-9653181917",
+    "email": "aspak0131@gmail.com",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "Guru Hargobind Nagar, Gali No. 12",
+      "addressLocality": "Ludhiana",
+      "addressRegion": "Punjab",
+      "postalCode": "141001",
+      "addressCountry": "IN"
+    },
+    "areaServed": {
+      "@type": "Country",
+      "name": "India"
+    },
+    "hasMap": "https://maps.app.goo.gl/Nszn23Rwh92gyqQn9?g_st=aw",
+    "sameAs": [
+      "https://www.instagram.com/asgarluxurybags?stkn=MWRvcnloZGdvOWNlcg==",
+      "https://www.facebook.com/share/1H4wcmmLet/",
+      "https://x.com/md_asgar_786",
+      "https://www.threads.com/@asgarluxurybags",
+      "https://www.youtube.com/@asgarluxurybags"
     ]
   }
   </script>
@@ -106,6 +78,62 @@
        CSS
   ========================== -->
   <link rel="stylesheet" href="style.css" />
+
+  <!-- IMAGE LIGHTBOX STYLES -->
+  <style>
+    .hero-image img,
+    .card-image img,
+    .visual-grid img,
+    .custom-visual img,
+    .about-image img {
+      cursor: zoom-in;
+    }
+
+    .photo-lightbox {
+      position: fixed;
+      inset: 0;
+      z-index: 9999;
+      background: rgba(0, 0, 0, 0.92);
+      display: none;
+      align-items: center;
+      justify-content: center;
+      padding: 20px;
+    }
+
+    .photo-lightbox.active {
+      display: flex;
+    }
+
+    .photo-lightbox img {
+      max-width: 92vw;
+      max-height: 85vh;
+      object-fit: contain;
+      border-radius: 10px;
+      box-shadow: 0 10px 40px rgba(0, 0, 0, 0.6);
+    }
+
+    .photo-lightbox-close {
+      position: fixed;
+      top: 16px;
+      right: 18px;
+      width: 42px;
+      height: 42px;
+      border: none;
+      border-radius: 50%;
+      background: rgba(255, 255, 255, 0.16);
+      color: #ffffff;
+      font-size: 28px;
+      line-height: 1;
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .photo-lightbox-close:hover {
+      background: rgba(255, 255, 255, 0.3);
+    }
+  </style>
 </head>
 <body>
 
@@ -678,7 +706,60 @@
     <a href="https://wa.me/919653181917?text=Hello%20ASGAR%20Manufacturer%20Bags%2C%20I%20want%20to%20make%20an%20enquiry." target="_blank" rel="noopener noreferrer" class="float-whatsapp" aria-label="WhatsApp ASGAR Manufacturer Bags">WA</a>
   </div>
 
+  <!-- =====================================================
+       PHOTO LIGHTBOX POPUP
+  ====================================================== -->
+  <div class="photo-lightbox" id="photoLightbox" aria-hidden="true">
+    <button type="button" class="photo-lightbox-close" id="photoLightboxClose" aria-label="Close photo">&times;</button>
+    <img id="photoLightboxImg" src="" alt="Full preview" />
+  </div>
+
   <!-- JAVASCRIPT -->
   <script src="script.js"></script>
+  <script>
+    (function () {
+      const lightbox = document.getElementById("photoLightbox");
+      const lightboxImg = document.getElementById("photoLightboxImg");
+      const closeBtn = document.getElementById("photoLightboxClose");
+      const clickableImages = document.querySelectorAll(
+        ".hero-image img, .card-image img, .visual-grid img, .custom-visual img, .about-image img"
+      );
+
+      function openLightbox(src, alt) {
+        lightboxImg.src = src;
+        lightboxImg.alt = alt || "Product photo";
+        lightbox.classList.add("active");
+        lightbox.setAttribute("aria-hidden", "false");
+        document.body.style.overflow = "hidden";
+      }
+
+      function closeLightbox() {
+        lightbox.classList.remove("active");
+        lightbox.setAttribute("aria-hidden", "true");
+        lightboxImg.src = "";
+        document.body.style.overflow = "";
+      }
+
+      clickableImages.forEach(function (img) {
+        img.addEventListener("click", function () {
+          openLightbox(img.src, img.alt);
+        });
+      });
+
+      closeBtn.addEventListener("click", closeLightbox);
+
+      lightbox.addEventListener("click", function (e) {
+        if (e.target === lightbox) {
+          closeLightbox();
+        }
+      });
+
+      document.addEventListener("keydown", function (e) {
+        if (e.key === "Escape" && lightbox.classList.contains("active")) {
+          closeLightbox();
+        }
+      });
+    })();
+  </script>
 </body>
 </html>
